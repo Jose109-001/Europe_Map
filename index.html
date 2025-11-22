@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Map of European Countries</title>
+
+    <!-- Leaflet CSS -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+
+    <!-- Leaflet MarkerCluster CSS -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🗺️ Map of European Countries (Loaded from API)</h1>
+        <p class="subtitle">
+          This map displays country locations loaded dynamically from the
+          <strong>REST Countries API</strong> instead of an Excel file.
+        </p>
+      </header>
+
+      <section class="map-section">
+        <h2>📍 European Country Locations</h2>
+        <div id="map"></div>
+        <div id="loading" class="loading">Loading map data...</div>
+        <div id="error" class="error" style="display: none"></div>
+      </section>
+
+      <section class="data-section">
+        <h2>📊 Country Data (Loaded from API)</h2>
+        <div class="table-container">
+          <table id="countryTable">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Country</th>
+                <th>Latitude</th>
+                <th>Longitude</th>
+              </tr>
+            </thead>
+            <tbody id="tableBody">
+              <!-- Data will be inserted here -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Leaflet MarkerCluster JS -->
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
